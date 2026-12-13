@@ -2,7 +2,7 @@
 
 [Website](https://yuminquant.github.io/) · [Research](https://yuminquant.github.io/writing/) · [Experience](https://yuminquant.github.io/experience.html) · [LinkedIn](https://www.linkedin.com/in/yumin-wu-a37198247/) · [Email](mailto:devinwym1022@outlook.com)
 
-I’m Yumin Wu. I develop intraday strategies for commodity futures and execution algorithms for equities. My research starts with a question I can test in code. **How much of a signal survives portfolio constraints and trading costs?**
+Full-stack quantitative researcher at one of China’s leading hedge funds. Develop mid- and high-frequency trading strategies for equities and futures.
 
 ## Selected projects
 
@@ -30,7 +30,3 @@ A parallel pricer for European, Asian and barrier options. I ran the same experi
 - **MITx** · [MicroMasters in Statistics and Data Science](https://credentials.edx.org/credentials/2659aff42d18424daa829c6fd9946904/) · **CQF Institute** · Certificate in Quantitative Finance.
 
 [Achievements](https://yuminquant.github.io/achievements.html) · [Education](https://yuminquant.github.io/education.html)
-
----
-
-Looking for the original Python backtesting framework? Its code and full history are now in **[YuminQuant-Legacy](https://github.com/YuminQuant/YuminQuant-Legacy)**.
