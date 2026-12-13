@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -18 172 172" fill="none">
+  <rect x="-14" y="-18" width="172" height="172" rx="28" fill="#11102b"/>
+  <defs>
+    <linearGradient id="sheet" x2=".8" y2="1"><stop stop-color="#2b1a57"/><stop offset="1" stop-color="#7355bd"/></linearGradient>
+    <g id="layer" stroke-linejoin="round">
+      <path d="M10 45 72 12 134 45 72 78Z" fill="url(#sheet)"/>
+      <path d="m26 37 62 33m-46-42 62 33M57 20l62 33m-93 0 62-33M42 61l62-33M57 70l62-33" opacity=".5"/>
+    </g>
+  </defs>
+  <use href="#layer" y="42" stroke="#7756d6"/>
+  <use href="#layer" y="21" stroke="#ae93fd"/>
+  <use href="#layer" stroke="#dfcdff"/>
+  <path d="m26 53 31-17 30 17 32-16" stroke="#ffe6ac" stroke-width="2"/>
+  <g fill="#ffe6ac"><circle cx="26" cy="53" r="3"/><circle cx="57" cy="36" r="3"/><circle cx="87" cy="53" r="3"/><circle cx="119" cy="37" r="3"/></g>
+</svg>
